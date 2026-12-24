@@ -1,0 +1,23 @@
+Machine Learning Basics
+
+Machine learning is a field of artificial intelligence in which computers learn patterns from data instead of being given explicit rules. There are three main families of learning. In supervised learning the training data contains the correct answers, called labels, and the model learns to predict them; classification and regression are the two typical tasks. In unsupervised learning there are no labels and the model looks for structure on its own, for example by clustering similar customers together. In reinforcement learning an agent learns by trial and error, receiving rewards for good actions and penalties for bad ones.
+
+Training, validation and test sets
+
+Data is usually divided into three parts. A common split is 70% for training, 15% for validation and 15% for testing. The training set is used to fit the model, the validation set is used to tune hyperparameters and compare models, and the test set is touched only once at the end to estimate how the model will perform on unseen data. Using the test set repeatedly during development leaks information and gives an over-optimistic result.
+
+Overfitting
+
+Overfitting happens when a model memorises the training data, including its noise, and therefore performs well on training examples but poorly on new ones. Typical remedies are collecting more data, using a simpler model, early stopping, dropout in neural networks, and regularisation, which adds a penalty for large weights to the loss function. The opposite problem, underfitting, occurs when the model is too simple to capture the pattern at all. Balancing the two is known as the bias-variance trade-off.
+
+Gradient descent
+
+Most models are trained with gradient descent. At each step the algorithm computes the gradient of the loss with respect to the parameters and moves the parameters a small step in the opposite direction. The size of the step is the learning rate. If the learning rate is too high the updates overshoot the minimum and the loss may diverge; if it is too low, training is very slow and may get stuck.
+
+Evaluation metrics
+
+Accuracy is the fraction of predictions that are correct, but it is misleading when classes are imbalanced. Precision is the fraction of predicted positives that are truly positive, and recall is the fraction of actual positives that the model finds. The F1 score is the harmonic mean of precision and recall, so it is high only when both are high.
+
+Cross-validation
+
+When data is limited, k-fold cross-validation gives a more reliable estimate. The data is split into k folds; the model is trained k times, each time using a different fold as the validation set and the remaining folds for training, and the k scores are averaged.

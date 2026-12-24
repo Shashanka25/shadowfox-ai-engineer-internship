@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#7B2FBE"    # the purple used in the presentation
+
+[server]
+maxUploadSize = 15        # MB; same limit as MAX_FILE_BYTES in rag/ingestion.py
+
+[client]
+toolbarMode = "viewer"      # hides the Deploy button and developer menu
+
+[browser]
+gatherUsageStats = false

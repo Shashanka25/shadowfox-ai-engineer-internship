@@ -1,0 +1,15 @@
+# secrets - never commit API keys
+.env
+**/.env
+.env.new
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+03-advanced-production-rag/backend/data/
+.DS_Store
+.agents/
+.claude/
+.streamlit/secrets.toml
